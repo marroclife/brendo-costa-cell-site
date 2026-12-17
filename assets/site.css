@@ -33,3 +33,10 @@ dialog h2{color:#ff9e93;font-size:36px}
 
 
 #toggle:hover{color:#fff}.sos:focus-visible,.cta:focus-visible{outline-color:#fff} .logo:hover{color:white}#estimate{overflow-wrap:anywhere} @media(min-width:900px) and (max-width:1020px){header{padding-inline:2%}nav{gap:10px;font-size:14px}}
+header .logo{display:flex;align-items:center;gap:9px;font:900 24px/1 "Arial Narrow",Arial,sans-serif;letter-spacing:-.045em}
+header .logo i{width:41px;aspect-ratio:240/290;background:url(brendo-costa.png) 56% 26% / 262% auto no-repeat;mix-blend-mode:screen}
+header .logo span{display:block;color:#64fbfa}
+header .logo small{display:block;border-top:2px solid;margin-top:4px;padding-top:4px;font:700 9px/1 Arial,sans-serif;letter-spacing:0}
+#sobre{align-items:center}.brandfull{display:block;width:min(100%,380px);height:auto;margin:auto;mix-blend-mode:screen}
+@media(max-width:1100px){header .logo{font-size:20px;gap:5px}header .logo small{font-size:7.5px}header .logo i{width:31px}}
+@media(max-width:370px){header .logo{font-size:17px}header .logo small{font-size:6.5px}header .logo i{width:28px}}

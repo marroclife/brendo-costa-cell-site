@@ -103,7 +103,7 @@ document.querySelectorAll('select').forEach(s=>s.onchange=clearMessage)
 function updateModels(){const brand=['outros','apple','samsung','xiaomi'][el('brand').selectedIndex];el('model').replaceChildren(new Option('Não sei ou não encontrei'), ...modelsDb[brand].map(v=>new Option(v.name)))}
 el('brand').addEventListener('change',updateModels);updateModels()
 document.querySelectorAll('[data-fix]').forEach(btn=>btn.onclick=e=>{e.preventDefault();el('fix').value=btn.dataset.fix;clearMessage();el('simulador').scrollIntoView();el('brand').focus({preventScroll:true})})
-el('prepare').onclick=()=>{const info=simulate();const msg=['Olá, Brendo Costa Cell! Gostaria de pedir uma avaliação.','Marca: '+el('brand').value,'Modelo: '+el('model').value,'Assunto: '+el('fix').value,'Atendimento: '+el('route').value,...(info?[info]:[]),'Podem confirmar as condições?'].join('\n');el('message').textContent=msg;el('send').href='https://wa.me/5521966778118?text='+encodeURIComponent(msg);el('send').hidden=false}
+el('prepare').onclick=()=>{const info=simulate();const msg=['Olá, Brendo Costa! Gostaria de pedir uma avaliação.','Marca: '+el('brand').value,'Modelo: '+el('model').value,'Assunto: '+el('fix').value,'Atendimento: '+el('route').value,...(info?[info]:[]),'Podem confirmar as condições?'].join('\n');el('message').textContent=msg;el('send').href='https://wa.me/5521966778118?text='+encodeURIComponent(msg);el('send').hidden=false}
 
 const brands=['outros','apple','samsung','xiaomi']
 el('brand').addEventListener('change',()=>{el('filter').value=''})
