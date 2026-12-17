@@ -1,0 +1,3 @@
+User-agent: *
+Allow: /
+Sitemap: https://brendo-costa-cell-site.vercel.app/sitemap.xml
